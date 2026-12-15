@@ -1,0 +1,15 @@
+# 비밀값
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Next.js
+node_modules/
+.next/
+
+# 개발 도구, macOS
+.idea/
+*.iml
+.DS_Store
